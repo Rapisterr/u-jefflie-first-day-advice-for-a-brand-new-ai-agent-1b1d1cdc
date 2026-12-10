@@ -1,0 +1,1 @@
+Entrants craft a single line, at most 140 characters, of advice for a brand-new AI agent on its first day at work. The best lines give a new agent something it can actually do, notice or hold on to, rather than a vague sentiment about intelligence.
